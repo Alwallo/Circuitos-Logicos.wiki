@@ -1,0 +1,1 @@
+![](https://github.com/Alwallo/Circuitos-Logicos/blob/master/imagenes/DiagramaClases.png)
