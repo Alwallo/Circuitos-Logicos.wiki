@@ -1,2 +1,3 @@
 Se utilizó la estructura de datos: Lista Enlazada, conectada a la clase Nodo, donde se guarda el componente, su nombre, su posición en "x", su posición en "y", su ancho y su altura mediante el método "insert First".
+
 Cada vez que se mueve el objeto se actualiza en esta lista su posición, mediante el método "update", usando el método "find" de la clase Lista Enlazada, que tiene por parámetro un String que sería el nombre del componente que se busca.
